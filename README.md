@@ -1,6 +1,8 @@
 # YouTube Playlists MCP
 
-A simple MCP server to manage YouTube playlist built in Typescript.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+A simple MCP server to manage YouTube playlists.
 
 ## Setup
 
@@ -60,6 +62,6 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
 
 ## Notes
 
-- Watch Later is not supported due to a YouTube API limitation
+- "Watch Later" is not supported due to a YouTube API limitation
 - The server authenticates on startup and automatically refreshes tokens when they expire
 - If authentication doesn't work in Firefox, try a Chromium-based browser
